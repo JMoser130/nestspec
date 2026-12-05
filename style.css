@@ -62,3 +62,5 @@ footer a { margin-right: 16px; }
   .features { grid-template-columns: 1fr; }
   .shots { grid-template-columns: repeat(3, 1fr); gap: 8px; }
 }
+.store { display: inline-block; }
+.store img { width: 246px; height: 82px; object-fit: contain; vertical-align: middle; }
