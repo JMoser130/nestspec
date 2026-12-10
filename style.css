@@ -64,3 +64,7 @@ footer a { margin-right: 16px; }
 }
 .store { display: inline-block; }
 .store img { width: 246px; height: 82px; object-fit: contain; vertical-align: middle; }
+
+/* Guide tables (water heater age) */
+table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
